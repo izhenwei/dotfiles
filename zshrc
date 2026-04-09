@@ -173,3 +173,6 @@ setopt correct
 setopt share_history
 setopt auto_cd
 setopt extended_glob
+
+# OpenClaw Completion
+source "/Users/willy/.openclaw/completions/openclaw.zsh"
